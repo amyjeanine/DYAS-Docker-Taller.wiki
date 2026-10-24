@@ -8,7 +8,6 @@
 
 **Enlaces**
 
-- Repositorio: https://github.com/amyjeanine/DYAS-Docker-Taller
 - Imagen publicada: https://hub.docker.com/r/amyjean/friendlyhello
 - Backend de AsisTec con su Dockerfile: https://github.com/amyjeanine/soporte-tecnico-corte2
 
