@@ -26,4 +26,14 @@ El contador no empezó en 1 porque `./data` conserva las visitas de las pruebas 
 
 ## Ejercicio 2: usar la imagen de un compañero
 
-⏳ COMPLETAR cuando llegue la imagen del compañero: de quién es, el nombre `usuario/friendlyhello:tag`, qué cambié en el compose y qué pasó (incluido cualquier problema de compatibilidad, como puerto o nombre del servicio de Redis).
+Usé la imagen de un compañero, `itsn3m3515/friendlyhello:0.1.0` (https://hub.docker.com/r/itsn3m3515/friendlyhello), publicada con los tags `0.1.0` y `latest`. Copié mi compose del ejercicio 1 como `docker-compose.companero.yaml` y solo cambié la línea `image:` del servicio `web`.
+
+Docker descargó la imagen (`Pulled`) y la página responde en http://localhost:4000. Cuando hice la primera captura de `docker compose ps`, `web` todavía estaba en `health: starting`, así que repetí el comando un par de minutos después y los dos servicios aparecen `healthy`.
+
+![10 companero Pulled y ps](images/10_companero-Pulled-y-ps.png)
+
+![10 companero ps healthy](images/10_companero-ps-healthy.png)
+
+Se nota que es la imagen de mi compañero y no la mía: su página dice «Hola World!», mientras que mi imagen publicada dice «Hello World!». No hubo problemas de compatibilidad: su imagen también escucha en el puerto 8000 y se conecta al servicio `redis`.
+
+![10 companero pagina](images/10_companero-pagina.png)
